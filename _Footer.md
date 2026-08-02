@@ -1,1 +1,1 @@
-_© 2026 filik19_
+_© Evropske Debrecinske Bagety 2026_
