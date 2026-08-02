@@ -1,6 +1,5 @@
-The ball is the main reason this game is useful.
-The ball's image is bald kreekcraft, the image is used in the logo and the ball.<br>
-The reason of why this is in the game is because i didn't come up with something else
+The ball is the thing you control. See here
 <br>
 Image:<br>
-<img width="990" height="707" alt="Screenshot_9" src="https://github.com/user-attachments/assets/f0ee28b4-0481-488e-b9de-8ae4565fd6fd" />
+<img width="1123" height="893" alt="image" src="https://github.com/user-attachments/assets/6cc1c93b-6d47-4e24-8bf1-7027112059fc" />
+
