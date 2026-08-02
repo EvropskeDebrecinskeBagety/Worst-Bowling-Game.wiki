@@ -1,3 +1,3 @@
-You (the player) is the legend, The #1 thing in the game, bu it is not that greatly made.<br>
-Here is how you look: a stick with a camera inside<br>
-<img width="850" height="518" alt="Screenshot_10" src="https://github.com/user-attachments/assets/c492a176-2ae5-480a-9423-a5fbdda99f5e" />
+You (the player) is the ball, you control it. you can fall into the void witch will result in debrecinska bageta jumpscaring you
+<img width="1146" height="878" alt="image" src="https://github.com/user-attachments/assets/5400bab0-d012-4515-87f9-1093054f1646" />
+
