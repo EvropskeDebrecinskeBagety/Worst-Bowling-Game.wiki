@@ -12,8 +12,6 @@ dev:
 
 > `dev parkour` - teleports to parkour area
 >
-> `dev alahakbar` - prints out what happened 11. september 2001
->
 > `dev hellomoto` - prints out hello moto
 
 useless:
@@ -27,8 +25,10 @@ give:
 Legacy commands:
 
 > `dev testmap` - teleports to testmap - last seen on 2026.09.1.4 pre1
-
+>
 > `voidme` - teleports player to 9999, 9999, 9999 xyz - last seen on 2026.09.1.4 pre1
+>
+> `dev alahakbar` - last seen on 2026.09.1.4 pre1
 
 More commands are going to get added soon.
 Works only on 2026.09.1.3 PRE1/2 and newer.
